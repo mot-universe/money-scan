@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Money Scan</title>
+  <meta name="description" content="Official Privacy Policy for Money Scan (com.mot.moneyscan). Learn how Money Scan keeps your financial data 100% offline on your device with zero cloud servers and zero image retention." />
+  <meta name="theme-color" content="#0B0E11" />
+  <link rel="icon" type="image/png" href="../assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <div class="navbar-wrap">
+    <nav class="navbar" id="mainNav" aria-label="Main Navigation">
+      <a href="../" class="brand">
+        <span class="brand-logo">
+          <img src="../assets/logo.png" alt="Money Scan Logo" />
+        </span>
+        <span>Money Scan</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="../#features">Features</a></li>
+        <li><a href="../#pricing">Pricing</a></li>
+        <li><a href="./" class="active">Privacy Policy</a></li>
+        <li><a href="../#faq">FAQ</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a
+          href="https://play.google.com/store/apps/details?id=com.mot.moneyscan"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          Get on Google Play
+        </a>
+        <button class="mobile-menu-btn" id="menuToggle" aria-label="Toggle Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <main class="policy-wrap">
+    <div class="policy-hero">
+      <div class="badge-pill">Official Legal Document</div>
+      <h1>Privacy Policy — Money Scan</h1>
+      <p style="color: var(--text-secondary);">
+        Money Scan respects your privacy. This policy explains how Money Scan handles data on your device, why specific permissions are requested, and how Google Play in-app purchases work.
+      </p>
+      <div class="policy-meta">
+        <span><strong>Effective Date:</strong> December 20, 2026</span>
+        <span><strong>App Name:</strong> Money Scan</span>
+        <span><strong>Package ID:</strong> <code>com.mot.moneyscan</code></span>
+        <span><strong>Developer:</strong> MoT Universe</span>
+      </div>
+    </div>
+
+    <div class="lang-tabs" role="tablist" aria-label="Policy Language">
+      <button class="lang-tab active" id="tab-en" role="tab" aria-selected="true" onclick="switchLang('en')">English</button>
+      <button class="lang-tab" id="tab-id" role="tab" aria-selected="false" onclick="switchLang('id')">Bahasa Indonesia</button>
+    </div>
+
+    <!-- English Version -->
+    <article class="policy-card" id="policy-en">
+      <div class="policy-highlight">
+        <strong>Privacy Summary:</strong> Money Scan is 100% offline-first. Your transactions stay strictly on your device, no account is required, no images are saved to the database, and no personal financial data is transmitted to developer servers.
+      </div>
+
+      <h2>1. 100% Local Offline Storage (No Developer Servers)</h2>
+      <ul>
+        <li><strong>No Account Required:</strong> Money Scan does not require sign-up, login, email address, phone number, or personal profile information.</li>
+        <li><strong>On-Device Transaction Storage:</strong> All daily income and expense records (transaction title/category, numeric amount, transaction type, timestamp/date) and app preferences (theme, language, currency, local plan state) are stored <strong>exclusively on your device</strong> in local offline SQLite storage.</li>
+        <li><strong>No Cloud Upload:</strong> Money Scan does <strong>not</strong> transmit, sell, rent, or upload your transaction history or financial data to any developer-controlled server or third-party analytics service.</li>
+      </ul>
+
+      <h2>2. Camera, Photo Gallery &amp; On-Device Text Recognition (Zero Image Storage)</h2>
+      <p>Money Scan provides <strong>Scan Camera</strong>, <strong>Import Image</strong>, and <strong>Share Screenshot</strong> features to read receipt totals automatically:</p>
+      <ul>
+        <li><strong>Camera Permission (<code>CAMERA</code>):</strong> Used solely while the camera scanner screen is open to detect receipt text and totals on-device.</li>
+        <li><strong>Gallery / Shared Image Access:</strong> Used solely when you explicitly select an image or share a screenshot to Money Scan.</li>
+        <li><strong>On-Device OCR Processing:</strong> Text recognition runs locally on your device using Google ML Kit on-device text recognition.</li>
+        <li><strong>Zero Permanent Image Retention:</strong> Temporary cache image files created during scanning, image import, or share intent are <strong>deleted immediately</strong> right after text extraction finishes. Money Scan <strong>never</strong> saves image files, image paths, or image bytes into the application database.</li>
+      </ul>
+
+      <h2>3. In-App Purchases &amp; Billing (Google Play Billing)</h2>
+      <p>Money Scan offers three usage tiers:</p>
+      <ol>
+        <li><strong>Free Plan:</strong> Full access to all core features up to <strong>5 new transaction inputs per calendar day</strong>. Viewing history, reports, and editing/deleting existing transactions are always available.</li>
+        <li><strong>Pro Monthly Subscription ($0.49/month — <code>money_scan_monthly_049</code>):</strong> Unlocks unlimited daily transaction inputs while active. Subscriptions are billed and managed through Google Play Billing. If you cancel or do not renew, <strong>none of your stored transactions are deleted</strong>—your records remain intact on your device and new inputs simply return to the Free 5-inputs/day quota.</li>
+        <li><strong>Pro Lifetime One-Time Purchase ($4.99 — <code>money_scan_lifetime_499</code>):</strong> One-time payment unlocking permanent unlimited daily inputs.</li>
+      </ol>
+      <p>All payment processing, billing details, receipts, subscription renewals, and <strong>Restore Purchases</strong> verification are handled directly by <strong>Google Play</strong>. Money Scan does not collect or store your credit card or payment account numbers.</p>
+
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li>Because all transaction records live exclusively on your device, you have full control at all times.</li>
+        <li>You can edit, delete individual transactions, or reset all data directly inside the app.</li>
+        <li>Uninstalling the app or clearing app storage from your Android device settings permanently removes all local app data.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>Money Scan does not knowingly collect personal data from children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time if new features are added. Any updates will be published at <code>https://moneyscan.mot-universe.com/privacypolicy</code> with a revised Effective Date.</p>
+
+      <h2>7. Contact</h2>
+      <p>If you have any questions regarding this Privacy Policy or Money Scan, please contact the developer:</p>
+      <ul>
+        <li><strong>Developer:</strong> MoT Universe</li>
+        <li><strong>Website:</strong> <a href="https://moneyscan.mot-universe.com/" style="color: var(--accent-green);">https://moneyscan.mot-universe.com/</a></li>
+        <li><strong>Support Email:</strong> <code>support@mot-universe.com</code> <em>(replace with your active developer email if different)</em></li>
+      </ul>
+    </article>
+
+    <!-- Indonesian Version -->
+    <article class="policy-card" id="policy-id" style="display: none;">
+      <div class="policy-highlight">
+        <strong>Ringkasan Privasi:</strong> Money Scan berjalan 100% offline di perangkat Anda. Tidak perlu akun/login, tidak ada gambar struk yang disimpan ke database, dan data keuangan Anda tidak pernah dikirim ke server pengembang.
+      </div>
+
+      <h2>1. Penyimpanan 100% Lokal &amp; Offline (Tanpa Server Pengembang)</h2>
+      <ul>
+        <li><strong>Tanpa Akun / Login:</strong> Money Scan tidak meminta pendaftaran akun, email, nomor telepon, atau profil pribadi apa pun.</li>
+        <li><strong>Penyimpanan Lokal di Perangkat:</strong> Seluruh catatan pemasukan dan pengeluaran (nama/kategori transaksi, nominal, jenis transaksi, tanggal/waktu) serta pengaturan aplikasi (tema, bahasa, mata uang, status paket) disimpan <strong>hanya di perangkat Anda</strong> menggunakan database lokal SQLite.</li>
+        <li><strong>Tanpa Unggahan Cloud:</strong> Money Scan <strong>tidak</strong> mengirim, menjual, menyewakan, atau mengunggah riwayat transaksi maupun data keuangan Anda ke server pengembang atau layanan analitik pihak ketiga.</li>
+      </ul>
+
+      <h2>2. Izin Kamera, Galeri &amp; OCR di Perangkat (Tanpa Simpan Gambar)</h2>
+      <p>Money Scan menyediakan fitur <strong>Scan Kamera</strong>, <strong>Import Image</strong>, dan <strong>Bagikan Screenshot</strong> untuk membaca nominal struk secara otomatis:</p>
+      <ul>
+        <li><strong>Izin Kamera (<code>CAMERA</code>):</strong> Hanya digunakan saat layar pemindai kamera dibuka untuk membaca teks dan nominal struk langsung di perangkat.</li>
+        <li><strong>Akses Galeri / Gambar yang Dibagikan:</strong> Hanya digunakan saat Anda secara sadar memilih gambar atau membagikan screenshot ke Money Scan.</li>
+        <li><strong>Pemrosesan OCR Lokal:</strong> Pengenalan teks berjalan secara lokal di perangkat menggunakan Google ML Kit On-Device Text Recognition.</li>
+        <li><strong>Tanpa Penyimpanan Gambar Permanen:</strong> File gambar sementara yang dibuat saat pemindaian, impor gambar, atau share intent <strong>langsung dihapus</strong> segera setelah teks selesai diekstrak. Money Scan <strong>tidak pernah</strong> menyimpan file gambar ke dalam database aplikasi.</li>
+      </ul>
+
+      <h2>3. Pembelian Dalam Aplikasi (Google Play Billing)</h2>
+      <p>Money Scan menyediakan tiga paket penggunaan:</p>
+      <ol>
+        <li><strong>Paket Gratis:</strong> Akses fitur utama hingga maksimal <strong>5 input transaksi baru per hari</strong>. Melihat riwayat, laporan, serta mengedit atau menghapus transaksi tetap tersedia sepenuhnya.</li>
+        <li><strong>Pro Bulanan ($0.49/bulan — <code>money_scan_monthly_049</code>):</strong> Membuka input transaksi harian tanpa batas selama langganan aktif. Jika Anda berhenti berlangganan atau tidak memperpanjang, <strong>tidak ada data transaksi lama yang dihapus</strong>—data Anda tetap utuh di perangkat dan kuota input baru otomatis kembali ke batas Gratis 5 input/hari.</li>
+        <li><strong>Pro Seumur Hidup ($4.99 sekali bayar — <code>money_scan_lifetime_499</code>):</strong> Pembayaran satu kali untuk membuka input harian tanpa batas selamanya.</li>
+      </ol>
+      <p>Seluruh pemrosesan pembayaran, tagihan, perpanjangan langganan, dan fitur <strong>Pulihkan Pembelian (Restore Purchases)</strong> ditangani secara aman oleh <strong>Google Play</strong>. Money Scan tidak mengumpulkan atau menyimpan nomor kartu kredit maupun rekening pembayaran Anda.</p>
+
+      <h2>4. Retensi &amp; Penghapusan Data</h2>
+      <ul>
+        <li>Karena seluruh data tersimpan secara lokal di perangkat Anda, Anda memiliki kendali penuh kapan saja.</li>
+        <li>Anda dapat mengedit, menghapus transaksi tertentu, atau mereset seluruh data langsung dari dalam aplikasi.</li>
+        <li>Menghapus instalasi (uninstall) aplikasi atau menghapus data aplikasi melalui pengaturan Android akan menghapus seluruh data lokal secara permanen.</li>
+      </ul>
+
+      <h2>5. Privasi Anak</h2>
+      <p>Money Scan tidak secara sengaja mengumpulkan data pribadi dari anak di bawah usia 13 tahun (atau usia persetujuan digital yang berlaku di wilayah Anda).</p>
+
+      <h2>6. Perubahan Kebijakan Privasi</h2>
+      <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu apabila ada pembaruan fitur. Setiap perubahan akan dipublikasikan di <code>https://moneyscan.mot-universe.com/privacypolicy</code> disertai pembaruan Tanggal Berlaku.</p>
+
+      <h2>7. Kontak Pengembang</h2>
+      <p>Apabila Anda memiliki pertanyaan terkait Kebijakan Privasi ini atau aplikasi Money Scan, silakan hubungi:</p>
+      <ul>
+        <li><strong>Pengembang:</strong> MoT Universe</li>
+        <li><strong>Website:</strong> <a href="https://moneyscan.mot-universe.com/" style="color: var(--accent-green);">https://moneyscan.mot-universe.com/</a></li>
+        <li><strong>Email Dukungan:</strong> <code>support@mot-universe.com</code> <em>(ganti dengan email developer aktif Anda jika berbeda)</em></li>
+      </ul>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="brand">
+        <span class="brand-logo">
+          <img src="../assets/logo.png" alt="Money Scan Logo" />
+        </span>
+        <div>
+          <div>Money Scan</div>
+          <div class="footer-copy">Package: com.mot.moneyscan</div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="../">Home</a>
+        <a href="../#features">Features</a>
+        <a href="../#pricing">Pricing</a>
+        <a href="./">Privacy Policy</a>
+      </div>
+
+      <div class="footer-copy">&copy; 2026 MoT Universe. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    function switchLang(lang) {
+      const en = document.getElementById('policy-en');
+      const id = document.getElementById('policy-id');
+      const tabEn = document.getElementById('tab-en');
+      const tabId = document.getElementById('tab-id');
+      if (lang === 'id') {
+        en.style.display = 'none';
+        id.style.display = 'block';
+        tabEn.classList.remove('active');
+        tabId.classList.add('active');
+        tabEn.setAttribute('aria-selected', 'false');
+        tabId.setAttribute('aria-selected', 'true');
+      } else {
+        en.style.display = 'block';
+        id.style.display = 'none';
+        tabEn.classList.add('active');
+        tabId.classList.remove('active');
+        tabEn.setAttribute('aria-selected', 'true');
+        tabId.setAttribute('aria-selected', 'false');
+      }
+    }
+
+    const menuBtn = document.getElementById('menuToggle');
+    const nav = document.getElementById('mainNav');
+    if (menuBtn && nav) {
+      menuBtn.addEventListener('click', () => {
+        nav.classList.toggle('open');
+      });
+    }
+  </script>
+</body>
+</html>
